@@ -1,73 +1,68 @@
-<div align="center">
+\<div align="center">
 
 # Hi 👋, I'm Sathvik Talabathula
 
 ### B.Tech CSE (AI & ML) Student | CMR University
 
 💻 **Aspiring AI/ML Engineer**
-☕ Java • 🐍 Python • 🧩 DSA • 🔧 Git & GitHub
-🌱 Exploring Open Source & Software Development
 
-<p>
-I enjoy learning programming, building practical projects, solving problems, and continuously improving my technical skills.
-</p>
+☕ Java • ⚙️ C • 🐍 Learning Python • 🔧 Git & GitHub
 
-</div>
+🌱 Exploring Artificial Intelligence, Machine Learning & Software Development
+
+\<p>
+I enjoy exploring technology, building practical projects, learning how things work, and continuously improving my technical skills.
+\</p>
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 B.Tech CSE (AI & ML) student at **CMR University**
-* ☕ Currently strengthening **Java & Object-Oriented Programming**
-* 🐍 Learning **Python**
-* 🧩 Practicing **Data Structures & Algorithms**
-* 🔧 Learning **Git & GitHub** for professional software development
-* 🚀 Building practical projects to strengthen my programming and problem-solving skills
-* 🤝 Interested in **Open Source & GSoC**
-* 🎯 Long-term goal: **Become an AI/ML Engineer**
-* 📊 Building strong foundations in **Data Science & Machine Learning**
+- 🎓 B.Tech CSE (AI & ML) student at **CMR University**
+- ☕ Familiar with **Java and Object-Oriented Programming**
+- ⚙️ Familiar with **C Programming**
+- 🐍 Currently learning **Python**
+- 🔧 Using **Git & GitHub** to manage projects and track my learning progress
+- 🚀 Interested in building practical projects and exploring new technologies
+- 🤝 Interested in **Open Source & Google Summer of Code (GSoC)**
+- 📊 Exploring **Data Science and Machine Learning**
+- 🎯 Long-term goal: **Become an AI/ML Engineer**
 
 ---
 
-## 🔨 Currently Building
+## 🚀 My Projects
 
 ### 🥫 PantryPal
 
-A Java-based pantry management application built to strengthen my Core Java and Object-Oriented Programming skills.
+**Java-Based Pantry Management Application**
 
-**Focus:**
+PantryPal is a Java-based pantry management application designed to help users organise and manage their pantry items efficiently. It focuses on simplifying item management while providing a practical way to track pantry information. The project is developed to strengthen Core Java, Object-Oriented Programming and application development skills.
 
-* Java Fundamentals
-* Object-Oriented Programming
-* ArrayList
-* Exception Handling
-* File Handling
-* Git & GitHub
+**Tech Stack:** `Java` `OOP`
 
-**Status:** 🟢 In Progress
 
-**Tech:** `Java`
 
 ---
 
-## 📦 Previous Project
+### 🥗 Smart Health and Nutrition Analyser
 
-### 💰 Smart Finance Expense Tracker
+**C-Based Health and Nutrition Analysis Application**
 
-A Python-based personal finance management application that I started building to practice Python fundamentals and file handling.
+Smart Health and Nutrition Analyser is a C-based application designed to help users understand and analyse basic health and nutrition information. It aims to provide a simple way to evaluate nutritional details and encourage awareness of healthier lifestyle choices. The project demonstrates the application of C programming concepts to a real-world health-related problem.
 
-**Implemented so far:**
+**Tech Stack:** `C`
 
-* ➕ Add & view expenses
-* 📊 Expense calculations
-* 📁 CSV-based data storage
-* ✅ Basic input validation
-* 🛡️ Basic error handling
+---
 
-**Status:** 🟡 Paused
+### 📦 Inventory Management System
 
-**Tech:** `Python` `CSV` `File Handling`
+**C-Based Inventory Management Application**
+
+Inventory Management System is a C-based application designed to simplify the management of products and stock information. It focuses on organising inventory records and making basic stock-related operations easier to perform. The project demonstrates the use of C programming concepts to develop a practical management system.
+
+**Tech Stack:** `C`
 
 ---
 
@@ -75,25 +70,25 @@ A Python-based personal finance management application that I started building t
 
 ### 💻 Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=java,python,c" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=java,c,python](https://skillicons.dev/icons?i=java,c,python)" />
+\</p>
 
-### 🔧 Tools
+### 🔧 Tools & Technologies
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
 ---
 
 ## 📚 Currently Learning
 
-* ☕ **Java & Object-Oriented Programming**
-* 🧩 **Data Structures & Algorithms**
-* 🐍 **Python**
-* 🔧 **Git & GitHub**
-* 🌱 **Open Source Contribution**
+- 🐍 **Python Programming**
+- 🔧 **Git & GitHub**
+- 🤖 **Artificial Intelligence & Machine Learning Fundamentals**
+- 🌱 **Open Source Development**
+- 💻 **Software Development Practices**
 
 ---
 
@@ -108,9 +103,9 @@ Learn Git & GitHub
         ↓
 Build Personal Projects
         ↓
-Learn Branching & Pull Requests
+Understand Branching & Pull Requests
         ↓
-Practice Open Source Workflow
+Explore Open Source Projects
         ↓
 Make Small Contributions
         ↓
@@ -123,23 +118,24 @@ I want to focus on understanding the workflow and contributing meaningfully rath
 
 ---
 
-## 🎯 Goals for 2026
+## 🎯 Goals for 2026–2027
 
-* [ ] Strengthen Java fundamentals
-* [ ] Master Object-Oriented Programming
-* [ ] Improve DSA & problem-solving
-* [ ] Learn Git & GitHub professionally
-* [ ] Build and document practical projects
-* [ ] Build a strong GitHub portfolio
-* [ ] Practice open-source contribution workflow
-* [ ] Make my first real Open Source contribution
-* [ ] Prepare for Software Engineering internships
+- [ ] Strengthen Python fundamentals
+- [ ] Improve programming and problem-solving skills
+- [ ] Build practical Python projects
+- [ ] Strengthen Git & GitHub workflow
+- [ ] Build and maintain a strong GitHub portfolio
+- [ ] Learn professional software development practices
+- [ ] Explore open-source projects
+- [ ] Make my first meaningful open-source contribution
+- [ ] Strengthen foundations in Data Science and Machine Learning
+- [ ] Prepare for technical internships
 
 ---
 
 ## 🧠 What I'm Working Toward
 
-My long-term goal is to become an **AI/ML Engineer** with strong foundations in software engineering, data science, and machine learning.
+My long-term goal is to become an **AI/ML Engineer** with strong foundations in programming, software engineering, data science and machine learning.
 
 I want to develop the ability to:
 
@@ -154,33 +150,25 @@ Build AI Applications
       +
 Deploy & Maintain Systems
       ↓
-AI/ML Engineer
+  AI/ML Engineer
 ```
 
-I'm currently focusing on strong programming and software engineering fundamentals before progressing deeper into data science, machine learning, and AI.
+I'm currently focusing on strengthening my programming fundamentals and gaining practical experience before progressing deeper into Data Science, Machine Learning and Artificial Intelligence.
 
 ---
 
 ## 📫 Connect With Me
 
-<p>
+\<p> \<a href="[https://www.linkedin.com/in/sathvik-t-905164386](https://www.linkedin.com/in/sathvik-t-905164386)" target="\_blank"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<a href="https://www.linkedin.com/in/sathvik-t-905164386" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=mail2sathvik67@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=mail2sathvik67@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=mail2sathvik67@gmail.com)" target="\_blank"> \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a> \</p>
 
 ---
 
-<div align="center">
+\<div align="center">
 
 ### 💡 Learning consistently. Building continuously. Improving every day.
 
 ⭐ Thanks for visiting my profile!
 
-</div>
+\</div>
