@@ -1,4 +1,3 @@
-```html
 <div align="center">
 
   <h1>Hi 👋, I'm Sathvik Talabathula</h1>
@@ -51,7 +50,7 @@
 </p>
 
 <p><strong>Tech Stack:</strong> Java | OOP</p>
-<p><strong>Status:</strong> 🟢 In Progress</p>
+
 
 <br>
 
@@ -226,4 +225,3 @@ Deploy & Maintain Systems
   <p>⭐ Thanks for visiting my profile!</p>
 
 </div>
-```
